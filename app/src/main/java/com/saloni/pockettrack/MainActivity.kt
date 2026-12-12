@@ -74,6 +74,17 @@ fun PocketTrackApp(
     var currentDestination by remember { mutableStateOf(PocketTrackDestination.HOME) }
     var showAddDialog by remember { mutableStateOf(false) }
 
+    androidx.compose.runtime.LaunchedEffect(uiState.transactions) {
+        if (uiState.transactions.isEmpty()) {
+            viewModel.saveBudget(5000000L) // ₹50,000 budget
+            viewModel.addTransaction("Monthly Salary", 7500000L, "INCOME", "Salary", "October Salary")
+            viewModel.addTransaction("Grocery Shopping", 450000L, "EXPENSE", "Food & Dining", "Supermarket")
+            viewModel.addTransaction("Electricity Bill", 220000L, "EXPENSE", "Bills & Utilities", "Power bill")
+            viewModel.addTransaction("Fuel / Gas", 180000L, "EXPENSE", "Transport", "Petrol fill up")
+            viewModel.addTransaction("Dinner Out", 150000L, "EXPENSE", "Food & Dining", "Restaurant")
+        }
+    }
+
     Scaffold(
         modifier = Modifier.fillMaxSize(),
         topBar = {
