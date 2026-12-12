@@ -12,6 +12,18 @@ Built following Google's **Recommended Modern Android Architecture (MVVM + Repos
 
 ---
 
+## 📱 App Interfaces & Screenshots
+
+| Interface | Screenshot | Description & Technical Notes |
+| :--- | :---: | :--- |
+| **1. Home Dashboard** | <img src="screenshots/1_home_screen.png" width="220" /> | **Overview & Summary Cards**<br>• Displays live calculated total balance, total income, and total expenses.<br>• Real-time monthly budget progress bar showing spent percentage and remaining balance.<br>• List of recent transactions with quick navigation to full history. |
+| **2. Transaction Activity** | <img src="screenshots/2_activity_screen.png" width="220" /> | **Full History & Filtering**<br>• Chronological list of all user transactions.<br>• Interactive filter chips (*All, Expenses, Income*) with live count badge.<br>• One-tap deletion per transaction item linked to Room DB. |
+| **3. Budget Planner** | <img src="screenshots/3_budget_screen.png" width="220" /> | **Spending Limit Manager**<br>• Highlights monthly spending limit, total spent, and remaining funds.<br>• Interactive input form to set or update budget limit persisted in Room DB. |
+| **4. Category Reports** | <img src="screenshots/4_reports_screen.png" width="220" /> | **Spending Breakdown & Analytics**<br>• Groups all expense transactions by category (*Food & Dining, Utilities, Transport, etc.*).<br>• Calculates relative spending percentage with progress bar indicators. |
+| **5. Add Transaction** | <img src="screenshots/5_add_transaction_dialog.png" width="220" /> | **Entry Modal Dialog**<br>• Floating Action Button (+)-triggered modal dialog.<br>• Toggle between Income/Expense type, title, amount (₹), dynamic category dropdown, and optional notes. |
+
+---
+
 ## ✨ Key Features
 
 - 📊 **Real-time Balance & Budget Dashboard (`Home`)**: Instant overview of total balance, income vs expenses, interactive monthly budget progress bar, and recent transactions.
